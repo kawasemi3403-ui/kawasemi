@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>山田 太郎 | 自己紹介</title>
+  <style>
+    :root {
+      --navy-900: #0a1a3a;
+      --navy-800: #0f2557;
+      --navy-700: #163a7a;
+      --accent: #4da3ff;
+      --text: #1d2433;
+      --muted: #5b6577;
+      --bg: #f3f6fb;
+      --card: #ffffff;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", "Meiryo", sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.8;
+    }
+
+    /* ヘッダー */
+    header {
+      background: linear-gradient(135deg, var(--navy-900), var(--navy-700));
+      color: #fff;
+      text-align: center;
+      padding: 64px 20px 56px;
+    }
+    .avatar {
+      width: 112px;
+      height: 112px;
+      margin: 0 auto 20px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.12);
+      border: 3px solid var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.6rem;
+      font-weight: bold;
+    }
+    header h1 {
+      font-size: 2rem;
+      letter-spacing: 0.08em;
+    }
+    header .role {
+      margin-top: 6px;
+      color: #c7dcff;
+      font-size: 1rem;
+      letter-spacing: 0.1em;
+    }
+
+    /* ナビ */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: var(--navy-800);
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+    }
+    nav a {
+      display: block;
+      padding: 14px 20px;
+      color: #e3ecff;
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: background 0.2s;
+    }
+    nav a:hover, nav a:focus-visible { background: var(--navy-700); }
+
+    /* メイン */
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 40px 20px 56px;
+    }
+    section {
+      background: var(--card);
+      border-radius: 14px;
+      padding: 32px 28px;
+      margin-bottom: 28px;
+      box-shadow: 0 4px 16px rgba(15, 37, 87, 0.08);
+      scroll-margin-top: 64px;
+    }
+    section h2 {
+      color: var(--navy-800);
+      font-size: 1.4rem;
+      padding-left: 14px;
+      border-left: 5px solid var(--navy-700);
+      margin-bottom: 20px;
+    }
+
+    /* プロフィール */
+    .profile-list {
+      display: grid;
+      grid-template-columns: 7em 1fr;
+      row-gap: 10px;
+    }
+    .profile-list dt {
+      color: var(--muted);
+      font-weight: bold;
+    }
+    .intro { margin-top: 20px; }
+
+    /* カード */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--bg);
+      border-radius: 10px;
+      padding: 20px;
+      border-top: 4px solid var(--navy-700);
+    }
+    .card h3 {
+      font-size: 1.05rem;
+      color: var(--navy-800);
+      margin-bottom: 6px;
+    }
+    .card p {
+      font-size: 0.93rem;
+      color: var(--muted);
+    }
+
+    /* タグ */
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 20px;
+    }
+    .tags span {
+      background: var(--navy-800);
+      color: #fff;
+      font-size: 0.85rem;
+      padding: 4px 14px;
+      border-radius: 999px;
+    }
+
+    footer {
+      background: var(--navy-900);
+      color: #9fb3d9;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.85rem;
+    }
+
+    /* スマホ向け */
+    @media (max-width: 600px) {
+      header { padding: 48px 16px 40px; }
+      header h1 { font-size: 1.6rem; }
+      .avatar { width: 92px; height: 92px; font-size: 2.1rem; }
+      nav a { padding: 12px 14px; font-size: 0.9rem; }
+      main { padding: 24px 14px 40px; }
+      section { padding: 24px 18px; }
+      section h2 { font-size: 1.25rem; }
+      .profile-list { grid-template-columns: 1fr; row-gap: 0; }
+      .profile-list dd { margin-bottom: 10px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="avatar" aria-hidden="true">山</div>
+    <h1>山田 太郎</h1>
+    <p class="role">営業 / Sales</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#profile">プロフィール</a></li>
+      <li><a href="#skills">得意なこと</a></li>
+      <li><a href="#hobby">趣味</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="profile">
+      <h2>プロフィール</h2>
+      <dl class="profile-list">
+        <dt>名前</dt><dd>山田 太郎（やまだ たろう）</dd>
+        <dt>職業</dt><dd>営業</dd>
+        <dt>出身</dt><dd>東京都</dd>
+        <dt>趣味</dt><dd>ゲーム</dd>
+      </dl>
+      <p class="intro">
+        はじめまして、山田太郎です。法人向けの営業として、お客様の課題をじっくり伺い、最適な提案をすることを大切にしています。
+        人と話すことが好きで、仕事でもプライベートでも「また話したい」と思ってもらえる存在を目指しています。
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>得意なこと</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>ヒアリング</h3>
+          <p>お客様の話を丁寧に聞き、本当に困っていることを引き出すのが得意です。</p>
+        </div>
+        <div class="card">
+          <h3>提案・プレゼン</h3>
+          <p>複雑な内容もわかりやすく整理し、相手に伝わる形でお伝えします。</p>
+        </div>
+        <div class="card">
+          <h3>関係づくり</h3>
+          <p>一度きりではなく、長く信頼していただける関係を築くことを心がけています。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="hobby">
+      <h2>趣味</h2>
+      <p>
+        休日はもっぱらゲームを楽しんでいます。じっくり考える戦略ゲームから、友人とわいわい遊べるオンライン対戦まで幅広くプレイします。
+        攻略を考えて試行錯誤する過程は、営業の仕事にも通じるところがあると感じています。
+      </p>
+      <div class="tags">
+        <span>RPG</span>
+        <span>戦略シミュレーション</span>
+        <span>オンライン対戦</span>
+        <span>パズル</span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 山田 太郎
+  </footer>
+</body>
+</html>
